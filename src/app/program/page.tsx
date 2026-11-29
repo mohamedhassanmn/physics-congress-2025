@@ -47,13 +47,15 @@ const ProgramPage = async () => {
         )}
         <br />
         {invitePlenaryAndInvitedSpeakers?.title && invitePlenaryAndInvitedSpeakers?.content && (
-          <div>
-            <h2>{invitePlenaryAndInvitedSpeakers?.title}</h2>
-            <PortableText value={invitePlenaryAndInvitedSpeakers?.content} />
-          </div>
+          <>
+            <div>
+              <h2>{invitePlenaryAndInvitedSpeakers?.title}</h2>
+              <PortableText value={invitePlenaryAndInvitedSpeakers?.content} />
+            </div>
+            <br />
+            <br />
+          </>
         )}
-        <br />
-        <br />
         <h2>{plenarySpeakers?.title}</h2>
         <table id="ftable">
           <tbody>
